@@ -1,0 +1,7 @@
+Lisensi komponen pihak ketiga yang disertakan
+
+1. Raleway dan Nunito Sans (folder fonts/): SIL Open Font License 1.1.
+   Boleh dipakai dan disertakan dalam produk komersial. Hak cipta ada pada para pembuat fontnya.
+   Teks lisensi: https://openfontlicense.org
+2. SheetJS Community Edition 0.18.5 (xlsx.full.min.js): Apache License 2.0.
+   Salinan lisensi ada pada berkas LISENSI-SheetJS.txt.
